@@ -50,3 +50,4 @@ python main.py
 
 - The project relies on `psutil` to inspect live processes, so it must be run on a system with Python and access to process metrics.
 - The decision engine chooses the scheduling algorithm adaptively based on average burst time.
+
